@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- saved from url=(0028)http://127.0.0.1:8000/index/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Weather App</title>
+	<link rel="stylesheet" href="./Weather App_files/bootstrap.min.css">
+	<script src="./Weather App_files/bootstrap.bundle.min.js.download"></script>
+	<style>
+		body {
+			background-image: url("/static/images/weather2.jpg");
+			background-repeat: no-repeat;
+			background-size: cover;
+			background-position: center;
+			height: 100vh;
+		}
+	</style>
+</head>
+<body>
+	<div class="container d-flex flex-column justify-content-center align-items-center h-100">
+		
+		<form method="POST" class="d-flex mb-4 w-100 justify-content-center" style="max-width: 250px;">
+			<input type="hidden" name="csrfmiddlewaretoken" value="Rw4kAIEmeipr7JQbt6FBaUxsR4ff7zu6LfONSwpAQJgQtitNiHVcVBzTd9zZbmyc">
+			<input class="form-control me-2" type="search" name="search" placeholder="Enter city" required="">
+			<button class="btn btn-primary" type="submit">Search</button>
+		</form>
+
+		
+		<div class="bg-light p-4 rounded shadow text-center">
+			<h4 class="mb-2">Hyderabad</h4>
+			<h5>Temperature: 25.27°C</h5>
+		</div>
+		
+
+	</div>
+
+
+</body></html>
